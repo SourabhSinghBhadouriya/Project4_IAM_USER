@@ -2,8 +2,6 @@ provider "aws" {
   region = var.aws_region
 }
 
-# Task 1: Create IAM User
-
 resource "aws_iam_user" "s3_user" {
 
   name = var.iam_user_name
@@ -15,8 +13,6 @@ resource "aws_iam_user" "s3_user" {
   }
 
 }
-
-# Task 2: Attach S3 Read Policy (referencing the variable)
 
 resource "aws_iam_user_policy_attachment" "s3_read_attachment" {
 
